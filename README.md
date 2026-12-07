@@ -61,17 +61,6 @@ A community-powered accessibility guide for wheelchair users, piloted in Greater
 </tr>
 </table>
 
-### More projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [EcoHabit (Flutter)](https://github.com/SouheilGandi/EcoHabit_Flutter) | Eco-habit tracker with an MVVM structure | Flutter, Provider, REST |
-| [EcoHabit (Android)](https://github.com/SouheilGandi/EcoHabit_Android) | Native Android version of EcoHabit | Kotlin, Retrofit |
-| [ManageTask (iOS)](https://github.com/SouheilGandi/ManageTask_IOS) | Native iOS task manager | Swift |
-| [Task_Back](https://github.com/SouheilGandi/Task_Back) | REST API for the task manager | Node.js, Express, MongoDB |
-| [Souheil_DevOps](https://github.com/SouheilGandi/Souheil_DevOps) | Spring Boot service packaged for a CI/CD pipeline, with metrics exposed for monitoring | Spring Boot, MySQL, Docker, Prometheus |
-| [MazeGame](https://github.com/SouheilGandi/MazeGame_Unity) | 3D maze game | Unity, C# |
-| [Meals](https://github.com/SouheilGandi/Meals_App) · [Quiz](https://github.com/SouheilGandi/Flutter_Quiz_App) · [Expense Tracker](https://github.com/SouheilGandi/Flutter_Expense_Tracker_App) | Flutter apps covering navigation, state management, forms and charts | Flutter, Dart |
 
 ## Tech stack
 
@@ -128,26 +117,6 @@ A community-powered accessibility guide for wheelchair users, piloted in Greater
   <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" />
 </p>
 
-## Experience
-
-| | |
-|---|---|
-| **Software Engineer, fintech (Millime)** · Feb – Jul 2026 | Flutter customer app and Spring Boot services for a mobile wallet: eKYC onboarding, transfers, recharge, interbank clearing |
-| **Software Engineer, Greeny Solutions** · 2025 – 2026 (intern, then freelance) | Full-stack IoT platform for indoor farms: Flutter apps, Node.js API, realtime alerts, AI disease detection |
-| **Software Engineering Intern, Advancia IT System** · 2024 | Software engineering internship |
-
-🏅 Hashgraph Developer Certification (Web3), 2024
-
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SouheilGandi&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SouheilGandi&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
----
-
-<div align="center">
 
 📫 Let's talk: [kandi.souheil@gmail.com](mailto:kandi.souheil@gmail.com)
 
