@@ -75,6 +75,4 @@ I build complete products, from the mobile or desktop client to the API, the dat
 </p>
 
 
-📫 Let's talk: [kandi.souheil@gmail.com](mailto:kandi.souheil@gmail.com)
-
 </div>
