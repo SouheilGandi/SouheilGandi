@@ -18,7 +18,6 @@ I build complete products, from the mobile or desktop client to the API, the dat
 - 💼 I've shipped a **fintech mobile wallet** with digital eKYC onboarding, an **IoT platform for indoor farming**, and a **desktop app that turns long videos into short clips with AI**
 - 🧱 I work across the whole stack: **Flutter, Kotlin, Swift** on mobile · **React, TypeScript, Electron** on web and desktop · **Node.js, Spring Boot, ASP.NET Core, FastAPI** on the backend
 - 🏗️ I care about clean architecture (Clean Architecture, BLoC, layered services), security (JWT, OAuth2/Keycloak) and code that the next developer can read
-- 🎤 I also teach programming, AI and robotics to students
 
 ## Featured projects
 
