@@ -19,48 +19,6 @@ I build complete products, from the mobile or desktop client to the API, the dat
 - 🧱 I work across the whole stack: **Flutter, Kotlin, Swift** on mobile · **React, TypeScript, Electron** on web and desktop · **Node.js, Spring Boot, ASP.NET Core, FastAPI** on the backend
 - 🏗️ I care about clean architecture (Clean Architecture, BLoC, layered services), security (JWT, OAuth2/Keycloak) and code that the next developer can read
 
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 [Clip Studio](https://github.com/SouheilGandi/clip-studio)
-A local-first desktop app that turns long videos and **live streams** into ready-to-post short clips. Pipeline: GPU transcription → LLM picks the best moments → face-aware 9:16 reframing → animated captions → a full timeline editor → posting queue.
-
-`Electron` `React` `TypeScript` `Python` `FastAPI` `FFmpeg` `faster-whisper` `LLMs` · 210 tests, CI on GitHub Actions
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 [Millime](https://github.com/SouheilGandi/millime)
-A mobile wallet with **fully digital onboarding**: ID card scan, selfie and liveness check, e-signature. Then transfers, bill payment, recharge and cardless ATM withdrawals, plus a back office for KYC levels, agents and interbank clearing.
-
-`Flutter` `Spring Boot` `Java 17` `Keycloak` `MQTT` `Node.js` `TensorFlow.js` `PostgreSQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 [GreenyApp](https://github.com/SouheilGandi/greenyapp)
-An indoor farming platform: live sensor data per room, threshold alerts with push notifications, remote actuators, and **plant disease detection from a photo** with YOLO. Mobile app, web admin, API and AI service.
-
-`Flutter` `BLoC` `Node.js` `Express` `MongoDB` `Firebase` `Socket.IO` `Python` `YOLO`
-
-</td>
-<td width="50%" valign="top">
-
-### ♿ [Tunisia Accessibility](https://github.com/SouheilGandi/tunisia-accessibility)
-A community-powered accessibility guide for wheelchair users, piloted in Greater Tunis. Designed around first-hand, dated reports rather than a single score, with architecture decisions recorded as ADRs. *(In progress: API, authentication and PostGIS setup done.)*
-
-`Kotlin` `Jetpack Compose` `ASP.NET Core` `C#` `PostgreSQL` `PostGIS` `MapLibre` `Docker`
-
-</td>
-</tr>
-</table>
-
-
 ## Tech stack
 
 **Mobile**
